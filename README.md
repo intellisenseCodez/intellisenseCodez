@@ -62,5 +62,5 @@ Here are some of the projects I’ve worked on and challenges I’ve tackled:
 - 💼 [LinkedIn](https://www.linkedin.com/in/olamilekan-oyekanmi/)  
 - 🧠 [Medium](https://medium.com/@oyekanmiakande)  
 - 🐦 [Youtube](https://www.youtube.com/@data_coach_ola)  
-- 📧 Email: **oyekanmi.lekan@example.com**  
+- 📧 Email: **oyekanmiakande@gmail.com**
 
